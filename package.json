@@ -1,0 +1,44 @@
+{
+  "name": "gestao-manutencao-pit-stop",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "web:local": "expo start --web --localhost --port 8083",
+    "web:clean": "expo start --web --localhost --port 8084 --clear",
+    "web:preview": "vite --host 127.0.0.1 --port 5173",
+    "web:build": "vite build",
+    "web:serve": "vite preview --host 127.0.0.1 --port 5173",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~6.1.2",
+    "@expo/vector-icons": "^15.0.2",
+    "@supabase/supabase-js": "^2.108.1",
+    "expo": "~54.0.0",
+    "expo-file-system": "~19.0.11",
+    "expo-sharing": "~14.0.7",
+    "expo-status-bar": "~3.0.0",
+    "html-to-image": "^1.11.13",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-url-polyfill": "^3.0.0",
+    "react-native-view-shot": "4.0.3",
+    "react-native-web": "^0.21.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@types/react": "~19.1.0",
+    "@types/react-dom": "~19.1.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "babel-preset-expo": "~54.0.0",
+    "typescript": "~5.9.2",
+    "vite": "^5.4.21"
+  }
+}
